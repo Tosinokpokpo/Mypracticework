@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.submit
+{
+background-color: blue;
+padding: 0.5em;
+color: aliceblue;
+border: none;
+outline: none;
+border-radius: 12px;
+margin: 2rem 5rem;
+}
